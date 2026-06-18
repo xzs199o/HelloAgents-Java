@@ -1,0 +1,2 @@
+{"ts":"2026-05-29T15:50:43.923095","session_id":"s-20260529-155043-9eab","step":null,"event":"session_start","payload":{"agent_name":"simple-agent","agent_type":"SimpleAgent"}}
+{"ts":"2026-05-29T15:51:22.890479","session_id":"s-20260529-155043-9eab","step":null,"event":"session_end","payload":{"status":"success","final_answer":"你好呀！🙂\n\n有什么我可以帮你的吗？随时开口～","duration":1}}

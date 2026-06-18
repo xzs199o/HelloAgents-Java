@@ -1,0 +1,2 @@
+{"ts":"2026-05-22T09:32:53.539596","session_id":"s-20260522-093253-f4a0","step":null,"event":"session_start","payload":{"agent_name":"simple-agent","agent_type":"SimpleAgent"}}
+{"ts":"2026-05-22T09:33:14.954721","session_id":"s-20260522-093253-f4a0","step":null,"event":"session_end","payload":{"status":"success","duration":6,"final_answer":"你好！有什么我可以帮你的吗？请随时告诉我你的需求。😊"}}

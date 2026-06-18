@@ -1,0 +1,96 @@
+<html><head><meta charset='UTF-8'>
+<title>Trace: s-20260521-195926-fce2</title>
+<style>body{font-family:sans-serif;padding:20px;background:#f5f5f5}
+.event{margin:10px 0;padding:10px;border-radius:5px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+.event-type{font-weight:bold;color:#333}.step{color:#666;font-size:0.9em}
+pre{background:#f8f8f8;padding:10px;overflow-x:auto}</style></head><body>
+<h1>Trace: s-20260521-195926-fce2</h1>
+<p>Total events: 11</p>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;agent_name&quot; : &quot;test-plan&quot;,
+  &quot;agent_type&quot; : &quot;PlanSolveAgent&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;input&quot; : &quot;分析项目结构&quot;,
+  &quot;agent_type&quot; : &quot;PlanSolveAgent&quot;,
+  &quot;agent_name&quot; : &quot;test-plan&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>plan_generated</span>
+<pre>{
+  &quot;plan&quot; : [ &quot;直接回答问题: 分析项目结构&quot; ],
+  &quot;steps&quot; : 1
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>step_execution</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;step_content&quot; : &quot;直接回答问题: 分析项目结构&quot;,
+  &quot;step_index&quot; : 0
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>step_result</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;result&quot; : &quot;这是模拟回复&quot;,
+  &quot;step_index&quot; : 0
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_end</span>
+<pre>{
+  &quot;status&quot; : &quot;success&quot;,
+  &quot;duration&quot; : 0,
+  &quot;final_answer&quot; : &quot;步骤 1: 直接回答问题: 分析项目结构\n结果: 这是模拟回复\n\n&quot;,
+  &quot;plan_steps&quot; : 1
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;input&quot; : &quot;&quot;,
+  &quot;agent_type&quot; : &quot;PlanSolveAgent&quot;,
+  &quot;agent_name&quot; : &quot;test-plan&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>plan_generated</span>
+<pre>{
+  &quot;plan&quot; : [ &quot;直接回答问题: &quot; ],
+  &quot;steps&quot; : 1
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>step_execution</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;step_content&quot; : &quot;直接回答问题: &quot;,
+  &quot;step_index&quot; : 0
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>step_result</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;result&quot; : &quot;这是模拟回复&quot;,
+  &quot;step_index&quot; : 0
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_end</span>
+<pre>{
+  &quot;status&quot; : &quot;success&quot;,
+  &quot;duration&quot; : 0,
+  &quot;final_answer&quot; : &quot;步骤 1: 直接回答问题: \n结果: 这是模拟回复\n\n&quot;,
+  &quot;plan_steps&quot; : 1
+}</pre>
+</div>
+</body></html>

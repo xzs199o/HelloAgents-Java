@@ -1,0 +1,23 @@
+{
+  "session_id" : "s-20260521-201821-478214ba",
+  "created_at" : "2026-05-21T20:18:21.349805",
+  "agent_config" : {
+    "name" : "test-react",
+    "llm_model" : null,
+    "agent_type" : "ReActAgent"
+  },
+  "history" : [ {
+    "role" : "user",
+    "content" : "计算 2+3*4"
+  }, {
+    "role" : "assistant",
+    "content" : "最终答案"
+  } ],
+  "tool_schema_hash" : "",
+  "read_cache" : { },
+  "metadata" : {
+    "created_at" : "2026-05-21T20:18:21.335031",
+    "total_tokens" : 17,
+    "total_steps" : 0
+  }
+}

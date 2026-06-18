@@ -1,0 +1,12 @@
+{"ts":"2026-05-21T20:15:16.758035","session_id":"s-20260521-201516-eb2d","step":null,"event":"session_start","payload":{"agent_name":"test-reflection","agent_type":"ReflectionAgent"}}
+{"ts":"2026-05-21T20:15:17.140734","session_id":"s-20260521-201516-eb2d","step":null,"event":"session_start","payload":{"agent_type":"ReflectionAgent","input":"写一首关于春天的诗","agent_name":"test-reflection"}}
+{"ts":"2026-05-21T20:15:17.141230","session_id":"s-20260521-201516-eb2d","step":1,"event":"reflection_iteration","payload":{"max_iterations":3,"iteration":1}}
+{"ts":"2026-05-21T20:15:17.142564","session_id":"s-20260521-201516-eb2d","step":1,"event":"execution_result","payload":{"answer":"这是模拟回复","iteration":1}}
+{"ts":"2026-05-21T20:15:17.142820","session_id":"s-20260521-201516-eb2d","step":1,"event":"reflection_result","payload":{"iteration":1,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:15:17.142933","session_id":"s-20260521-201516-eb2d","step":2,"event":"reflection_iteration","payload":{"max_iterations":3,"iteration":2}}
+{"ts":"2026-05-21T20:15:17.143069","session_id":"s-20260521-201516-eb2d","step":2,"event":"execution_result","payload":{"answer":"这是模拟回复","iteration":2}}
+{"ts":"2026-05-21T20:15:17.143158","session_id":"s-20260521-201516-eb2d","step":2,"event":"reflection_result","payload":{"iteration":2,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:15:17.143250","session_id":"s-20260521-201516-eb2d","step":3,"event":"reflection_iteration","payload":{"max_iterations":3,"iteration":3}}
+{"ts":"2026-05-21T20:15:17.143316","session_id":"s-20260521-201516-eb2d","step":3,"event":"execution_result","payload":{"answer":"这是模拟回复","iteration":3}}
+{"ts":"2026-05-21T20:15:17.143402","session_id":"s-20260521-201516-eb2d","step":3,"event":"reflection_result","payload":{"iteration":3,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:15:17.143659","session_id":"s-20260521-201516-eb2d","step":null,"event":"session_end","payload":{"duration":0,"status":"max_iterations","total_iterations":3,"final_answer":"这是模拟回复"}}

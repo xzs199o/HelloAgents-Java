@@ -1,0 +1,4 @@
+{"ts":"2026-05-21T20:19:23.013229","session_id":"s-20260521-201923-3ea1","step":null,"event":"session_start","payload":{"agent_name":"test-react","agent_type":"ReActAgent"}}
+{"ts":"2026-05-21T20:19:23.014157","session_id":"s-20260521-201923-3ea1","step":null,"event":"message_written","payload":{"role":"user","content":"你好"}}
+{"ts":"2026-05-21T20:19:23.015","session_id":"s-20260521-201923-3ea1","step":1,"event":"model_output","payload":{"tool_calls":0,"content":"直接回复"}}
+{"ts":"2026-05-21T20:19:23.015192","session_id":"s-20260521-201923-3ea1","step":null,"event":"session_end","payload":{"total_steps":1,"duration":0,"status":"success","final_answer":"直接回复"}}

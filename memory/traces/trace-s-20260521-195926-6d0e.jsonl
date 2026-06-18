@@ -1,0 +1,4 @@
+{"ts":"2026-05-21T19:59:26.407680","session_id":"s-20260521-195926-6d0e","step":null,"event":"session_start","payload":{"agent_name":"test-react","agent_type":"ReActAgent"}}
+{"ts":"2026-05-21T19:59:26.496971","session_id":"s-20260521-195926-6d0e","step":null,"event":"message_written","payload":{"content":"计算 2+3*4","role":"user"}}
+{"ts":"2026-05-21T19:59:26.497268","session_id":"s-20260521-195926-6d0e","step":1,"event":"model_output","payload":{"content":"这是模拟回复","tool_calls":0}}
+{"ts":"2026-05-21T19:59:26.497380","session_id":"s-20260521-195926-6d0e","step":null,"event":"session_end","payload":{"status":"success","duration":0,"total_steps":1,"final_answer":"这是模拟回复"}}
