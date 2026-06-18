@@ -1,0 +1,105 @@
+<html><head><meta charset='UTF-8'>
+<title>Trace: s-20260521-201821-5742</title>
+<style>body{font-family:sans-serif;padding:20px;background:#f5f5f5}
+.event{margin:10px 0;padding:10px;border-radius:5px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+.event-type{font-weight:bold;color:#333}.step{color:#666;font-size:0.9em}
+pre{background:#f8f8f8;padding:10px;overflow-x:auto}</style></head><body>
+<h1>Trace: s-20260521-201821-5742</h1>
+<p>Total events: 12</p>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;agent_type&quot; : &quot;ReflectionAgent&quot;,
+  &quot;agent_name&quot; : &quot;test-reflection&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;agent_name&quot; : &quot;test-reflection&quot;,
+  &quot;input&quot; : &quot;写一首诗&quot;,
+  &quot;agent_type&quot; : &quot;ReflectionAgent&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_iteration</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;iteration&quot; : 1,
+  &quot;max_iterations&quot; : 3
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>execution_result</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;iteration&quot; : 1,
+  &quot;answer&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_result</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;iteration&quot; : 1,
+  &quot;reflection&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_iteration</span>
+<span class='step'> [Step 2]</span>
+<pre>{
+  &quot;iteration&quot; : 2,
+  &quot;max_iterations&quot; : 3
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>execution_result</span>
+<span class='step'> [Step 2]</span>
+<pre>{
+  &quot;iteration&quot; : 2,
+  &quot;answer&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_result</span>
+<span class='step'> [Step 2]</span>
+<pre>{
+  &quot;iteration&quot; : 2,
+  &quot;reflection&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_iteration</span>
+<span class='step'> [Step 3]</span>
+<pre>{
+  &quot;iteration&quot; : 3,
+  &quot;max_iterations&quot; : 3
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>execution_result</span>
+<span class='step'> [Step 3]</span>
+<pre>{
+  &quot;iteration&quot; : 3,
+  &quot;answer&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>reflection_result</span>
+<span class='step'> [Step 3]</span>
+<pre>{
+  &quot;iteration&quot; : 3,
+  &quot;reflection&quot; : &quot;这是模拟回复&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_end</span>
+<pre>{
+  &quot;final_answer&quot; : &quot;这是模拟回复&quot;,
+  &quot;total_iterations&quot; : 3,
+  &quot;status&quot; : &quot;max_iterations&quot;,
+  &quot;duration&quot; : 0
+}</pre>
+</div>
+</body></html>

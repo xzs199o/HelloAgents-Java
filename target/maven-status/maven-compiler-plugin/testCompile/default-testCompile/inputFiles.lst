@@ -1,0 +1,12 @@
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/HelloAgentsApplicationTests.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/agents/MySimpleAgentTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/agents/PlanSolveAgentTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/agents/ReActAgentTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/agents/ReflectionAgentTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/agents/SimpleAgentTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/context/ContextBuilderTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/tools/ToolChainTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/tools/builtin/NoteToolTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/tools/builtin/TerminalToolTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/tools/builtin/pdfassistant/PDFLearningAssistantTest.java
+/Users/xiehongmao/code/HelloAgents-Java/src/test/java/com/helloagents/tools/builtin/rag/RAGToolTest.java

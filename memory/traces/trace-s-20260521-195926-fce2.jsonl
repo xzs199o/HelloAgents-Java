@@ -1,0 +1,6 @@
+{"ts":"2026-05-21T19:59:26.408567","session_id":"s-20260521-195926-fce2","step":null,"event":"session_start","payload":{"agent_name":"test-plan","agent_type":"PlanSolveAgent"}}
+{"ts":"2026-05-21T19:59:26.516258","session_id":"s-20260521-195926-fce2","step":null,"event":"session_start","payload":{"input":"分析项目结构","agent_type":"PlanSolveAgent","agent_name":"test-plan"}}
+{"ts":"2026-05-21T19:59:26.516462","session_id":"s-20260521-195926-fce2","step":null,"event":"plan_generated","payload":{"plan":["直接回答问题: 分析项目结构"],"steps":1}}
+{"ts":"2026-05-21T19:59:26.526428","session_id":"s-20260521-195926-fce2","step":1,"event":"step_execution","payload":{"step_content":"直接回答问题: 分析项目结构","step_index":0}}
+{"ts":"2026-05-21T19:59:26.527316","session_id":"s-20260521-195926-fce2","step":1,"event":"step_result","payload":{"result":"这是模拟回复","step_index":0}}
+{"ts":"2026-05-21T19:59:26.527427","session_id":"s-20260521-195926-fce2","step":null,"event":"session_end","payload":{"status":"success","duration":0,"final_answer":"步骤 1: 直接回答问题: 分析项目结构\n结果: 这是模拟回复\n\n","plan_steps":1}}

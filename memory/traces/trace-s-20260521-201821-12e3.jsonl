@@ -1,0 +1,12 @@
+{"ts":"2026-05-21T20:18:21.312836","session_id":"s-20260521-201821-12e3","step":null,"event":"session_start","payload":{"agent_type":"ReflectionAgent","agent_name":"test-reflection"}}
+{"ts":"2026-05-21T20:18:21.313144","session_id":"s-20260521-201821-12e3","step":null,"event":"session_start","payload":{"agent_name":"test-reflection","input":"","agent_type":"ReflectionAgent"}}
+{"ts":"2026-05-21T20:18:21.313238","session_id":"s-20260521-201821-12e3","step":1,"event":"reflection_iteration","payload":{"iteration":1,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.313378","session_id":"s-20260521-201821-12e3","step":1,"event":"execution_result","payload":{"iteration":1,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.313529","session_id":"s-20260521-201821-12e3","step":1,"event":"reflection_result","payload":{"iteration":1,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.313618","session_id":"s-20260521-201821-12e3","step":2,"event":"reflection_iteration","payload":{"iteration":2,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.313756","session_id":"s-20260521-201821-12e3","step":2,"event":"execution_result","payload":{"iteration":2,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.313904","session_id":"s-20260521-201821-12e3","step":2,"event":"reflection_result","payload":{"iteration":2,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.313993","session_id":"s-20260521-201821-12e3","step":3,"event":"reflection_iteration","payload":{"iteration":3,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.314124","session_id":"s-20260521-201821-12e3","step":3,"event":"execution_result","payload":{"iteration":3,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.314279","session_id":"s-20260521-201821-12e3","step":3,"event":"reflection_result","payload":{"iteration":3,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.314361","session_id":"s-20260521-201821-12e3","step":null,"event":"session_end","payload":{"final_answer":"这是模拟回复","total_iterations":3,"status":"max_iterations","duration":0}}

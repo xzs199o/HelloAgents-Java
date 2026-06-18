@@ -1,0 +1,2 @@
+{"ts":"2026-05-22T11:16:39.496871","session_id":"s-20260522-111639-75be","step":null,"event":"session_start","payload":{"agent_name":"simple-agent","agent_type":"SimpleAgent"}}
+{"ts":"2026-05-22T11:16:41.160149","session_id":"s-20260522-111639-75be","step":null,"event":"session_end","payload":{"status":"success","duration":0,"final_answer":""}}

@@ -1,0 +1,6 @@
+{"ts":"2026-05-21T20:18:21.383047","session_id":"s-20260521-201821-4c3f","step":null,"event":"session_start","payload":{"agent_type":"PlanSolveAgent","agent_name":"test-plan"}}
+{"ts":"2026-05-21T20:18:21.383475","session_id":"s-20260521-201821-4c3f","step":null,"event":"session_start","payload":{"agent_name":"test-plan","input":"分析项目结构","agent_type":"PlanSolveAgent"}}
+{"ts":"2026-05-21T20:18:21.383780","session_id":"s-20260521-201821-4c3f","step":null,"event":"plan_generated","payload":{"plan":["直接回答问题: 分析项目结构"],"steps":1}}
+{"ts":"2026-05-21T20:18:21.393421","session_id":"s-20260521-201821-4c3f","step":1,"event":"step_execution","payload":{"step_content":"直接回答问题: 分析项目结构","step_index":0}}
+{"ts":"2026-05-21T20:18:21.395603","session_id":"s-20260521-201821-4c3f","step":1,"event":"step_result","payload":{"result":"步骤执行完成","step_index":0}}
+{"ts":"2026-05-21T20:18:21.395705","session_id":"s-20260521-201821-4c3f","step":null,"event":"session_end","payload":{"final_answer":"步骤 1: 直接回答问题: 分析项目结构\n结果: 步骤执行完成\n\n","plan_steps":1,"status":"success","duration":0}}

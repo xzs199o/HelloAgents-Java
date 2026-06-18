@@ -1,0 +1,2 @@
+{"ts":"2026-05-21T19:59:26.407106","session_id":"s-20260521-195926-558b","step":null,"event":"session_start","payload":{"agent_name":"test-simple","agent_type":"SimpleAgent"}}
+{"ts":"2026-05-21T19:59:26.507812","session_id":"s-20260521-195926-558b","step":null,"event":"session_end","payload":{"final_answer":"这是模拟回复","duration":0,"status":"success"}}

@@ -1,0 +1,12 @@
+com/helloagents/tools/builtin/NoteToolTest.class
+com/helloagents/tools/ToolChainTest.class
+com/helloagents/tools/builtin/rag/RAGToolTest.class
+com/helloagents/agents/SimpleAgentTest.class
+com/helloagents/tools/builtin/TerminalToolTest.class
+com/helloagents/agents/PlanSolveAgentTest.class
+com/helloagents/context/ContextBuilderTest.class
+com/helloagents/HelloAgentsApplicationTests.class
+com/helloagents/agents/ReflectionAgentTest.class
+com/helloagents/agents/ReActAgentTest.class
+com/helloagents/agents/MySimpleAgentTest.class
+com/helloagents/tools/builtin/pdfassistant/PDFLearningAssistantTest.class

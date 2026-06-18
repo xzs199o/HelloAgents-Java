@@ -1,0 +1,6 @@
+{"ts":"2026-05-21T20:18:21.334929","session_id":"s-20260521-201821-4c32","step":null,"event":"session_start","payload":{"agent_type":"ReActAgent","agent_name":"test-react"}}
+{"ts":"2026-05-21T20:18:21.335423","session_id":"s-20260521-201821-4c32","step":null,"event":"message_written","payload":{"content":"计算 2+3*4","role":"user"}}
+{"ts":"2026-05-21T20:18:21.335601","session_id":"s-20260521-201821-4c32","step":1,"event":"model_output","payload":{"content":"","tool_calls":1}}
+{"ts":"2026-05-21T20:18:21.347508","session_id":"s-20260521-201821-4c32","step":1,"event":"tool_call","payload":{"tool_name":"Finish","tool_call_id":"call_1","args":{"answer":"最终答案"}}}
+{"ts":"2026-05-21T20:18:21.347924","session_id":"s-20260521-201821-4c32","step":1,"event":"tool_result","payload":{"tool_name":"Finish","status":"success","tool_call_id":"call_1","result":"最终答案: 最终答案"}}
+{"ts":"2026-05-21T20:18:21.348167","session_id":"s-20260521-201821-4c32","step":null,"event":"session_end","payload":{"final_answer":"最终答案","status":"success","duration":1,"total_steps":1}}

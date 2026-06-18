@@ -1,0 +1,70 @@
+<html><head><meta charset='UTF-8'>
+<title>Trace: s-20260521-201923-a9ea</title>
+<style>body{font-family:sans-serif;padding:20px;background:#f5f5f5}
+.event{margin:10px 0;padding:10px;border-radius:5px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+.event-type{font-weight:bold;color:#333}.step{color:#666;font-size:0.9em}
+pre{background:#f8f8f8;padding:10px;overflow-x:auto}</style></head><body>
+<h1>Trace: s-20260521-201923-a9ea</h1>
+<p>Total events: 7</p>
+<div class='event'>
+<span class='event-type'>session_start</span>
+<pre>{
+  &quot;agent_name&quot; : &quot;test-react&quot;,
+  &quot;agent_type&quot; : &quot;ReActAgent&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>message_written</span>
+<pre>{
+  &quot;role&quot; : &quot;user&quot;,
+  &quot;content&quot; : &quot;计算 2+3*4&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>model_output</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;tool_calls&quot; : 1,
+  &quot;content&quot; : &quot;&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>tool_call</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;args&quot; : {
+    &quot;answer&quot; : &quot;最终答案&quot;
+  },
+  &quot;tool_call_id&quot; : &quot;call_1&quot;,
+  &quot;tool_name&quot; : &quot;Finish&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>tool_result</span>
+<span class='step'> [Step 1]</span>
+<pre>{
+  &quot;result&quot; : &quot;最终答案: 最终答案&quot;,
+  &quot;tool_call_id&quot; : &quot;call_1&quot;,
+  &quot;status&quot; : &quot;success&quot;,
+  &quot;tool_name&quot; : &quot;Finish&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_end</span>
+<pre>{
+  &quot;total_steps&quot; : 1,
+  &quot;duration&quot; : 1,
+  &quot;status&quot; : &quot;success&quot;,
+  &quot;final_answer&quot; : &quot;最终答案&quot;
+}</pre>
+</div>
+<div class='event'>
+<span class='event-type'>session_end</span>
+<pre>{
+  &quot;total_steps&quot; : 1,
+  &quot;duration&quot; : 0,
+  &quot;status&quot; : &quot;success&quot;,
+  &quot;final_answer&quot; : &quot;最终答案&quot;
+}</pre>
+</div>
+</body></html>

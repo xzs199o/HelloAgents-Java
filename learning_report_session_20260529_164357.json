@@ -1,0 +1,15 @@
+{
+  "session_info" : {
+    "duration_seconds" : 0,
+    "user_id" : "test_user",
+    "start_time" : "2026-05-29T16:43:57.800831",
+    "session_id" : "session_20260529_164357"
+  },
+  "learning_metrics" : {
+    "concepts_learned" : 1,
+    "questions_asked" : 0,
+    "documents_loaded" : 0
+  },
+  "memory_summary" : "\uD83D\uDCCA 记忆系统摘要\n========================================\n用户: default_user\n\n【工作记忆】(working): 0 条\n\n【情景记忆】(episodic): 0 条\n\n【语义记忆】(semantic): 1 条\n  • [0.80] 测试概念\n\n总计: 1 条记忆",
+  "rag_status" : "\uD83D\uDCCA RAG 知识库统计\n==============================\n\uD83D\uDCC1 文档数: 0\n\uD83E\uDDE9 分块数: 0\n\uD83C\uDFF7️  命名空间: test_namespace\n\uD83D\uDDC4️  向量集合: test_collection\n\uD83E\uDDEC 嵌入模型: ollama:nomic-embed-text\n\uD83D\uDCD0 向量维度: 768"
+}

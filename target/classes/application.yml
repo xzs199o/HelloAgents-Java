@@ -1,0 +1,115 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hello-agents-java
+
+  # MySQL 数据源（MyBatis-Plus）
+  datasource:
+    url: jdbc:mysql://localhost:3307/hello_agents?useUnicode=true&characterEncoding=utf8mb4&serverTimezone=Asia/Shanghai
+    username: helloagent
+    password: hello-agents-password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # Spring Data Neo4j
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: hello-agents-password
+
+# ========== HelloAgents 多 LLM 提供商配置 ==========
+helloagents:
+  llm-providers:
+    # 默认使用的提供商名称
+    default: deepseek
+    # 可用提供商列表
+    configs:
+      - name: deepseek
+        model: deepseek-v4-flash
+        api-key: sk-44ca4340a8f44bf490beffa641b81067
+        base-url: https://api.deepseek.com
+        temperature: 0.7
+        timeout: 60
+
+      - name: gpt4o
+        model: gpt-4o
+        api-key: ${OPENAI_API_KEY:}
+        base-url: https://api.openai.com/v1
+        temperature: 0.7
+        timeout: 60
+
+  # 上下文工程配置
+  context:
+    context-window: 128000
+    compression-threshold: 0.8
+    min-retain-rounds: 10
+    tool-output-max-lines: 2000
+    tool-output-max-bytes: 51200
+    tool-output-truncate-direction: head
+
+  # 可观测性
+  observability:
+    trace-enabled: true
+    trace-dir: memory/traces
+    trace-sanitize: true
+
+  # 会话持久化
+  session:
+    enabled: true
+    session-dir: memory/sessions
+
+  # 子代理机制
+  subagent:
+    enabled: true
+    max-steps: 15
+
+  # 熔断器
+  circuit-breaker:
+    enabled: true
+    failure-threshold: 3
+    recovery-timeout: 300
+
+  # Embedding 向量化配置（Ollama 本地 nomic-embed-text）
+  embedding:
+    type: local
+    model-name: nomic-embed-text
+    base-url: http://localhost:11434
+    vector-size: 384
+
+  # Qdrant 向量数据库配置
+  qdrant:
+    url: http://localhost:6333
+    api-key: ""
+    collection: hello_agents_vectors
+    vector-size: 384
+    distance: cosine
+    timeout: 30
+
+  # Neo4j 图数据库配置
+  neo4j:
+    uri: bolt://localhost:7687
+    username: neo4j
+    password: hello-agents-password
+    database: neo4j
+    max-connection-lifetime: 3600
+    max-connection-pool-size: 50
+    connection-timeout: 60
+
+# MyBatis-Plus 配置
+mybatis-plus:
+  global-config:
+    db-config:
+      id-type: input
+      table-underline: true
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+
+# Actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

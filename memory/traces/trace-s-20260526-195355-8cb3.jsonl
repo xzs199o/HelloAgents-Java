@@ -1,0 +1,2 @@
+{"ts":"2026-05-26T19:53:55.907463","session_id":"s-20260526-195355-8cb3","step":null,"event":"session_start","payload":{"agent_type":"SimpleAgent","agent_name":"simple-agent"}}
+{"ts":"2026-05-26T19:55:13.173925","session_id":"s-20260526-195355-8cb3","step":null,"event":"session_end","payload":{"final_answer":"你好呀！😊\n\n今天有什么可以帮你的吗？尽管说，我随时待命～✨","duration":2,"status":"success"}}

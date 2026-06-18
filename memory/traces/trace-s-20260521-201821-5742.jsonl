@@ -1,0 +1,12 @@
+{"ts":"2026-05-21T20:18:21.300179","session_id":"s-20260521-201821-5742","step":null,"event":"session_start","payload":{"agent_type":"ReflectionAgent","agent_name":"test-reflection"}}
+{"ts":"2026-05-21T20:18:21.300748","session_id":"s-20260521-201821-5742","step":null,"event":"session_start","payload":{"agent_name":"test-reflection","input":"写一首诗","agent_type":"ReflectionAgent"}}
+{"ts":"2026-05-21T20:18:21.300970","session_id":"s-20260521-201821-5742","step":1,"event":"reflection_iteration","payload":{"iteration":1,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.303255","session_id":"s-20260521-201821-5742","step":1,"event":"execution_result","payload":{"iteration":1,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.303570","session_id":"s-20260521-201821-5742","step":1,"event":"reflection_result","payload":{"iteration":1,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.303667","session_id":"s-20260521-201821-5742","step":2,"event":"reflection_iteration","payload":{"iteration":2,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.303876","session_id":"s-20260521-201821-5742","step":2,"event":"execution_result","payload":{"iteration":2,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.304054","session_id":"s-20260521-201821-5742","step":2,"event":"reflection_result","payload":{"iteration":2,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.304146","session_id":"s-20260521-201821-5742","step":3,"event":"reflection_iteration","payload":{"iteration":3,"max_iterations":3}}
+{"ts":"2026-05-21T20:18:21.304275","session_id":"s-20260521-201821-5742","step":3,"event":"execution_result","payload":{"iteration":3,"answer":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.304429","session_id":"s-20260521-201821-5742","step":3,"event":"reflection_result","payload":{"iteration":3,"reflection":"这是模拟回复"}}
+{"ts":"2026-05-21T20:18:21.304658","session_id":"s-20260521-201821-5742","step":null,"event":"session_end","payload":{"final_answer":"这是模拟回复","total_iterations":3,"status":"max_iterations","duration":0}}
